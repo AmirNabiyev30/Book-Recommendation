@@ -6,5 +6,6 @@ pydantic
 numpy
 scikit-learn
 torch
-mlflow
 pandas
+streamlit
+requests
